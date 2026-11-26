@@ -1,0 +1,33 @@
+FICTIONAL LOCAL TEST DENTIST ACCOUNTS
+
+These are fictional test accounts, not real Dental Clinic for Dr. Eugel Solleza staff. Import
+demo_doctors.sql after the clinic schema to create/link the accounts. All use
+the same local test password shown below. Do not deploy these credentials to a
+public or production website.
+
+Staff sign-in page: admin/login.php
+Shared password: SmileDemo!2026
+
+TAYTAY BRANCH
+Rafael Cruz    | rafael.cruz.taytay@smileware.test         | General Dentistry
+Andrea Santos  | andrea.santos.taytay2@smileware.test      | General Dentistry
+Miguel Reyes   | miguel.reyes.taytay2@smileware.test        | Orthodontics
+Carla Mendoza  | carla.mendoza.taytay2@smileware.test       | Oral Surgery
+
+CAINTA BRANCH
+Daniel Garcia  | daniel.garcia.cainta@smileware.test        | General Dentistry
+
+LIPA CITY BRANCH
+Sofia Villanueva | sofia.villanueva.lipa@smileware.test    | General Dentistry
+
+BATANGAS CITY BRANCH
+Paolo Castillo | paolo.castillo.batangas@smileware.test    | General Dentistry
+
+STO. TOMAS BRANCH
+Camille Navarro | camille.navarro.stotomas@smileware.test  | General Dentistry
+
+ROSARIO BRANCH
+Luis Bautista  | luis.bautista.rosario@smileware.test      | General Dentistry
+
+GUIGUINTO BRANCH
+Elena Ramos    | elena.ramos.guiguinto@smileware.test      | General Dentistry

@@ -1,0 +1,22 @@
+DENTAL CLINIC WORKFLOW DEPLOYMENT CHECKLIST
+
+Fresh installation
+- Back up any existing database before an upgrade. The included SQL is for a new empty database only.
+- Import database/dental_clinic.sql. It creates the schema and one default administrator; patient, appointment, dentist, branch assignment, and procedure tables start empty.
+- Sign in as admin@gmail.com with password admin@123. Staff portals use email and password only. Change the default admin password immediately.
+- Add the real clinic services, dentist profiles and branch assignments, and receptionist/dentist accounts from the Admin portal.
+- Set SMILEWARE_DB_* values in the server environment for non-default database credentials. Do not commit production database credentials into this project.
+- Confirm the real branch directory and coordinates in config/branches.php before enabling nearest-branch suggestions.
+- Configure payment instructions in config/payments.php before accepting proof-based GCash or bank-transfer payments. The application stores proofs for admin review and does not process payments through a payment gateway.
+- Set PHP upload_max_filesize and post_max_size to at least 6M for supported receipt uploads (maximum 5 MB).
+
+Workflow notes
+- Dentists assigned to a branch can search and review records for patients with visits at that branch, including ongoing visits. Their patient view includes the dental chart.
+- Receptionists can search branch records and see ongoing visits plus submitted dentist consultations in the staff portal, and can print a copy.
+- Patient-facing service selection does not show prices. The treating dentist enters the actual service price during consultation.
+- Receptionist access is branch-scoped and demographic editing is audited; consultation details remain read-only.
+- Staff access to patient records is scoped to the staff member's assigned branch; patient records can be found in branches where they have appointments.
+- Archives hide eligible appointments and support restore; they do not delete clinical or billing data.
+- Reports and payment review are administrator-only and enforce server-side role checks.
+
+Existing database records are not deleted by application startup or this ZIP. The SQL installer contains no demo records beyond the default admin account. Handle deletion of live patient records only under the clinic's retention and backup policy.

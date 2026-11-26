@@ -1,0 +1,10 @@
+CURRENT WORKFLOW PACKAGE
+
+Patient: registration and email/password sign-in, booking, appointment history, records, payment proof submission, and personal archive/restore.
+
+Receptionist: branch-scoped appointment/front-desk workflow, searchable branch records for patients with visits at that branch, dentist-submitted consultations, demographic-only patient edits with audit history, and scoped archive/restore.
+
+Dentist: assigned schedules and consultation submission, plus searchable patient records for all customers with visits at the dentist's branch. Branch dentists can review ongoing and completed records and see/update the patient dental chart. Staff can view ongoing branch appointments and submitted consultations in the staff portal.
+
+Administrator: staff accounts, payment review, filtered reports, and archive/restore.
+

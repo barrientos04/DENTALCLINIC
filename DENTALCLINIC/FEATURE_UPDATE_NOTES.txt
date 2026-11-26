@@ -1,0 +1,9 @@
+CURRENT SYSTEM WORKFLOWS
+
+- Dentist patient records: any dentist assigned to the patient's visiting branch can search records by name, patient ID, email, or phone; review ongoing appointments, clinical history, and the dental chart; and add branch visit notes.
+- Staff branch records: receptionist accounts can search ongoing visits and dentist-submitted consultation details in the staff portal and print a copy.
+- Patient booking: service prices are hidden while choosing a booking; the treating dentist enters the actual price during consultation.
+- Receptionist profile edits remain demographic-only and audited. Staff patient records are scoped to their assigned branch and appointment history.
+- Archive and restore hides eligible appointments without deleting clinical or billing records.
+
+See README_XAMPP.txt and WORKFLOW_SETUP_CHECKLIST.txt for setup.
